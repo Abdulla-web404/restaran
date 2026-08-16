@@ -1,23 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+// Navbar qayerdaligini aytdingiz, shuning uchun uni to'g'ri import qilamiz
+import Navbar from './components/Navbar'; 
+
+// MenuPage faqat BIR MARTA import qilinishi shart:
+import MenuPage from './components/MenuPage'; 
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* Yuqoridagi navigatsiya paneli (Logotip va linklar) */}
+      <Navbar /> 
+      
+      {/* Pastdagi chap tomonlama menyu va mahsulotlar */}
+      <MenuPage />
     </div>
   );
 }
