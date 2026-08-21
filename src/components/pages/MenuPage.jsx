@@ -4,7 +4,7 @@ import Sidebar from './Sidebar.jsx';
 export default function MenuPage() {
   const menuData = {
     lavash: [
-      { id: 1, name: "Original katta lavash", price: 32000, oldPrice: 40000, img: "https://cc.oqtepalavash.uz/api/image/aa44149a-db72-44ca-8749-18b7d87cb51e_sma" },
+      { id: 1, name: "Original katta lavash", price: 32000, oldPrice: 40000, img: "https://cc.oqtepalavash.uz/api/image/aa44149a-db72-44ca-8749-18b7d87cb51e_small.png" },
       { id: 2, name: "Tandir lavash", price: 39000, oldPrice: 45000, img: "https://cc.oqtepalavash.uz/api/image/9196c5d0-3449-43ec-b6b4-349846788392_small.png" }
     ],
     shaurma: [
