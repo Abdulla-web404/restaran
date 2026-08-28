@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-export default function ProductCard ({ product, onAddToCart }) {
+export default function ProductCard({ product, onAddToCart }) {
   const [isLiked, setIsLiked] = useState(false);
 
   return (
@@ -24,14 +24,14 @@ export default function ProductCard ({ product, onAddToCart }) {
 
       {/* LIKE va SAVAT TUGMALARI */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <button 
+        <button
           onClick={() => setIsLiked(!isLiked)}
           style={{ border: 'none', background: 'transparent', fontSize: '20px', cursor: 'pointer' }}
         >
           {isLiked ? '❤️' : '🤍'}
         </button>
 
-        <button 
+        <button
           onClick={onAddToCart}
           style={{
             backgroundColor: '#28a745',

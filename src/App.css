@@ -63,7 +63,7 @@ body {
   outline: none;
   font-size: 14px;
   background-color: rgba(255, 255, 255, 0.95);
-  box-shadow: inset 0 1px 3px rgba(0,0,0,0.06);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
 .header-cart-btn {
@@ -78,13 +78,13 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
   transition: all 0.2s ease;
 }
 
 .header-cart-btn:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
 }
 
 .cart-badge {
@@ -156,7 +156,8 @@ body {
 }
 
 .sidebar-menu-item.active .sidebar-item-icon {
-  filter: brightness(0) invert(1); /* Ikonkani oq rangga o'tkazish */
+  filter: brightness(0) invert(1);
+  /* Ikonkani oq rangga o'tkazish */
 }
 
 .sidebar-item-icon {
@@ -310,7 +311,7 @@ body {
   width: 400px;
   height: 100vh;
   background: white;
-  box-shadow: -10px 0 40px rgba(0,0,0,0.1);
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.1);
   z-index: 1000;
   padding: 30px;
   box-sizing: border-box;
@@ -472,7 +473,8 @@ body {
   gap: 10px;
 }
 
-.fav-add-to-cart, .fav-delete {
+.fav-add-to-cart,
+.fav-delete {
   background: #f4f5f7;
   border: none;
   width: 32px;
